@@ -1,0 +1,5 @@
+session_id,event_name,date,start_time,end_time,timezone,title,description,track,level,speaker_id,speaker_name,room
+S001,EventBuddy Demo Summit,2026-12-12,09:30,10:15,Asia/Kolkata,Opening Keynote: AI in Everyday Products,How AI assistants are changing consumer experiences,AI,Beginner,SP01,Asha Raman,Main Hall
+S002,EventBuddy Demo Summit,2026-12-12,10:30,11:30,Asia/Kolkata,Build Your First RAG App,Hands-on introduction to retrieval augmented generation,AI Engineering,Intermediate,SP02,Rahul Menon,Workshop Room A
+S003,EventBuddy Demo Summit,2026-12-12,11:45,12:30,Asia/Kolkata,Practical Data Visualization,Make useful charts and tell compelling data stories,Data Science,Beginner,SP03,Meera Iyer,Room B
+S004,EventBuddy Demo Summit,2026-12-12,14:00,14:45,Asia/Kolkata,Securing AI Workflows,Threat modeling and safeguards for AI applications,Security,Intermediate,SP04,Kiran Shah,Room B
