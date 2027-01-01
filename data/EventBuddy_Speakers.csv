@@ -1,0 +1,5 @@
+speaker_id,name,role,organization,expertise,bio,session_ids
+SP01,Asha Raman,AI Product Lead,Demo Labs,AI product design,Demo speaker profile for testing the assistant,S001
+SP02,Rahul Menon,ML Engineer,Example Technologies,RAG and LLM applications,Demo speaker profile for testing the assistant,S002
+SP03,Meera Iyer,Data Visualization Specialist,Sample Analytics,Data storytelling,Demo speaker profile for testing the assistant,S003
+SP04,Kiran Shah,Security Engineer,Prototype Security,AI application security,Demo speaker profile for testing the assistant,S004
